@@ -1,5 +1,5 @@
 # 🚀Backend that uses gemini-3.5-flash-lite to recognise image and explain it
-
+## 🧑‍🎓For educational purposes and created as an exercise
 Basic backend Python FastAPI task that uses gemini model 3.5-flash-lite to recognise images and describes the details.
 
 
