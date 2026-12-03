@@ -1,7 +1,7 @@
 from dotenv import load_dotenv
 from fastapi import FastAPI
 
-from app.routers import gemini_image
+from app.routers import gemini
 
 load_dotenv()
 app = FastAPI(title="Gemini AI Application")
@@ -12,4 +12,4 @@ def root():
     return "Gemini ai generating"
 
 
-app.include_router(gemini_image.router)
+app.include_router(gemini.router)
